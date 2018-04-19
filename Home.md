@@ -9,8 +9,8 @@ variables = { v_ij | 0 =< i < 9  and 0 =< j < 9 }
 <br>
 domains = {1,2,3,4,5,6,7,8,9}
 <br>
-constraints = {< (v_ij), for_all(y): ((0 =< y < 9) and (j != y)) => (v_ij != v_iy) >,
+constraints = {< (v_ij), **∀y:** ((0 =<y<9) **and** (j!=y)) => (v_ij!=v_iy) >,
 <br>
-               < (v_ij), for_all(x): ((0 =< x < 9) and (j != x)) => (v_uj != v_xj) >,
+               < (v_ij), **∀x:** ((0 =<x<9) **and** (j!=x)) => (v_uj!=v_xj) >,
 <br>
-               < (v_ij, for_all(v_xy): ((floor(x/3) = floor(i/3) and floor(y/3)=floor(j/3) and (x!=i or y!=j)) => v_ij!=v_xy >}
+               < (v_ij), **∀v_xy:** ((floor(x/3)=floor(i/3) **and** floor(y/3)=floor(j/3) **and** (x!=i or y!=j)) => v_ij!=v_xy >}
