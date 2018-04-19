@@ -5,8 +5,6 @@ This is a program made in Python that can solve [Sudokus](https://de.wikipedia.o
 I modeled it as a constraint sadisfaction problem as learnt in the "Artificial Intelligence" lecture at [TUM](https://www.tum.de/nc/en/homepage/) (but independent from it).
 
 ### Constraint Sadisfaction Problem
-
-<br>
 variables = { v_ij | 0 =< i < 9  and 0 =< j < 9 }
 <br>
 domains = {1,2,3,4,5,6,7,8,9}
